@@ -251,6 +251,11 @@ address {
   margin-bottom: 0;
 }
 
+/* Contact details shown only in the printed/PDF version */
+.contact .print-only {
+  display: none;
+}
+
 @media (max-width: 768px) {
   body {
     flex-direction: column;
@@ -339,6 +344,10 @@ address {
 
   .contact span {
     margin: 0 3px;
+  }
+
+  .contact .print-only {
+    display: inline-block;
   }
 
   main {

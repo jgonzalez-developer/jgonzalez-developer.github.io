@@ -6,7 +6,7 @@
   <title>Jonatan Gonzalez – iOS & Flutter Developer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description"
-    content="Resume of Jonatan Gonzalez – iOS & Flutter Developer based in Buenos Aires, Argentina. 5+ years building mobile apps with Swift, SwiftUI, Objective-C, Dart and Flutter." />
+    content="Resume of Jonatan Gonzalez – iOS & Flutter Developer based in Buenos Aires, Argentina. 7+ years building mobile apps with Swift, SwiftUI, Objective-C, Dart and Flutter." />
   <meta name="author" content="Jonatan Gonzalez" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://jgonzalez-developer.github.io/" />
@@ -25,9 +25,8 @@
       "@type": "Person",
       "name": "Jonatan Gonzalez",
       "jobTitle": "iOS Engineer",
-      "description": "iOS & Flutter Developer with 5+ years of experience building mobile apps with Swift, SwiftUI, Combine, Objective-C, Dart and Flutter.",
+      "description": "iOS & Flutter Developer with 7+ years of experience building mobile apps with Swift, SwiftUI, Combine, Objective-C, Dart and Flutter.",
       "email": "mailto:jonatan_gonzalez@me.com",
-      "telephone": "+54 911 3666 7289",
       "url": "https://jgonzalez-developer.github.io/",
       "sameAs": ["https://linkedin.com/in/joni-iosdev"],
       "address": {
@@ -46,10 +45,12 @@
         { "@type": "Language", "name": "English", "alternateName": "en" }
       ],
       "knowsAbout": [
-        "Swift", "SwiftUI", "Combine", "Objective-C", "Dart", "Flutter",
-        "MVC", "MVP", "MVVM", "VIP", "Clean Architecture", "SOLID", "Coordinator", "Server-Driven UI",
-        "Xcode", "Swift Package Manager", "CocoaPods", "REST APIs", "GraphQL", "Firebase", "CI/CD",
-        "Unit testing", "XCTest", "fastlane", "Refactoring", "Modularization", "Scrum"
+        "Swift", "SwiftUI", "UIKit", "Combine", "async/await", "Objective-C", "Dart", "Flutter", "Bloc",
+        "Clean Architecture", "MVVM", "MVP", "VIP", "MVC", "Coordinator", "SOLID", "Server-Driven UI",
+        "Modularization", "Dependency Injection", "Swinject",
+        "XCTest", "Unit testing", "fastlane", "GitLab CI", "Xcode Cloud", "TestFlight", "CI/CD",
+        "REST APIs", "GraphQL", "Node.js", "Express", "MongoDB", "Firebase",
+        "Swift Package Manager", "CocoaPods", "Crashlytics", "Sentry", "Release management", "Scrum"
       ]
     }
   }
@@ -57,14 +58,14 @@
 </head>
 
 <body>
-  <button class="download-pdf-btn" type="button" onclick="downloadPDF()">Descargar PDF</button>
+  <button class="download-pdf-btn" type="button" onclick="downloadPDF()">Download PDF</button>
   <div class="page">
     <header>
       <h1>JONATAN GONZALEZ</h1>
       <p class="subtitle">iOS &amp; Flutter Developer</p>
       <address class="contact">
         <span>Buenos Aires, Argentina</span>•
-        <span><a href="tel:+5491136667289">+54 911 3666 7289</a></span>•
+        <span class="print-only"><a id="contact-phone"></a> •</span>
         <span><a href="mailto:jonatan_gonzalez@me.com">jonatan_gonzalez@me.com</a></span>
         <br />
         <span>
@@ -85,13 +86,12 @@
         <h2 id="summary-heading">Summary</h2>
         <div class="section-divider" aria-hidden="true"></div>
         <p>
-          Mobile developer with 5+ years of experience building intuitive, user-friendly mobile apps with best
-          practices.
-          I go beyond feature delivery: I identify opportunities, refactor critical flows, and help teams ship more
-          reliable code. I've worked with high-traffic products (MercadoLibre checkout), Server-Driven UI frameworks,
-          and full-stack mobile apps, using Swift, SwiftUI, Combine, Objective-C, Dart, and Flutter. I've built
-          complete Flutter applications from scratch, implementing robust architectures and integrating complex backend
-          services, always with a focus on product impact and team efficiency.
+          iOS Engineer with 7+ years of experience building high-traffic mobile apps in fintech (MercadoLibre
+          checkout, Galicia Bank) and aviation (Viva Aerobus airport operations), plus Server-Driven UI frameworks.
+          I work in Swift, SwiftUI, Combine and Objective-C on Clean Architecture and MVVM, backed by unit testing and
+          CI/CD delivery, and also build cross-platform apps in Flutter, including Catch Game, a full-stack product I
+          founded and launched. Beyond shipping features, I refactor critical flows, coordinate releases, and help
+          teams deliver more reliable code.
         </p>
       </section>
 
@@ -102,23 +102,29 @@
         <dl class="skills-grid">
           <div class="skill-group">
             <dt class="skill-group-title">Languages &amp; Frameworks:</dt>
-            <dd class="skill-group-body">Swift, SwiftUI, Combine, Objective-C, Dart, Flutter</dd>
+            <dd class="skill-group-body">Swift, SwiftUI, UIKit, Combine, async/await, Objective-C, Dart, Flutter (Bloc/Cubit)</dd>
           </div>
           <div class="skill-group">
-            <dt class="skill-group-title">Architectures &amp; Patterns:</dt>
-            <dd class="skill-group-body">MVC, MVP, MVVM, VIP, Clean Architecture, SOLID, Coordinator, Design Patterns,
-              Server-Driven UI</dd>
+            <dt class="skill-group-title">Architecture &amp; Patterns:</dt>
+            <dd class="skill-group-body">Clean Architecture, MVVM, MVP, VIP, MVC, Coordinator, SOLID, Design Patterns,
+              Server-Driven UI, Modularization, Dependency Injection (Swinject)</dd>
           </div>
           <div class="skill-group">
-            <dt class="skill-group-title">Tools &amp; Platforms:</dt>
-            <dd class="skill-group-body">Xcode, Android Studio, VS Code, Cursor AI, CocoaPods, Swift Package Manager,
-              REST APIs, GraphQL, Git (zsh), CI/CD, Firebase, Zoho CRM API, MercadoPago, crash &amp; product
-              analytics, Crashlytics, Sentry, Xcode Cloud, Jira</dd>
+            <dt class="skill-group-title">Testing &amp; Delivery:</dt>
+            <dd class="skill-group-body">XCTest, unit testing, fastlane, GitLab CI, Xcode Cloud, TestFlight, CI/CD</dd>
+          </div>
+          <div class="skill-group">
+            <dt class="skill-group-title">Backend &amp; Integrations:</dt>
+            <dd class="skill-group-body">REST APIs, GraphQL, Node.js, Express, MongoDB, Firebase, MercadoPago, Braintree,
+              Zoho CRM API</dd>
+          </div>
+          <div class="skill-group">
+            <dt class="skill-group-title">Tools:</dt>
+            <dd class="skill-group-body">Xcode, Swift Package Manager, CocoaPods, Git, Crashlytics, Sentry, Jira, Cursor AI</dd>
           </div>
           <div class="skill-group">
             <dt class="skill-group-title">Practices:</dt>
-            <dd class="skill-group-body">Code review, unit testing, refactoring, performance optimization,
-              modularization, Scrum / Agile</dd>
+            <dd class="skill-group-body">Code review, refactoring, performance optimization, release management, Scrum / Agile</dd>
           </div>
         </dl>
       </section>
@@ -246,30 +252,15 @@
 
         <article class="job">
           <div class="job-header">
-            <h3 class="job-main">
-              <span class="job-title">iOS Developer</span>,
-              <span class="job-company">Treggo Argentina (Part-Time)</span>
-            </h3>
-            <p class="job-meta"><time datetime="2020-07">Jul 2020</time> – <time datetime="2020-11">Nov 2020</time> · Buenos Aires, Argentina</p>
+            <h3 class="job-main">Earlier Experience</h3>
           </div>
           <ul>
-            <li>Integrated third-party SDKs (MercadoPago, Google Maps) using Swift.</li>
-            <li>Fixed bugs and implemented incremental improvements to the mobile app experience.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-header">
-            <h3 class="job-main">
-              <span class="job-title">iOS Developer</span>,
-              <span class="job-company">KwikVet</span>
-            </h3>
-            <p class="job-meta"><time datetime="2019-07">Jul 2019</time> – <time datetime="2020-03">Mar 2020</time> (Full-Time), then until <time datetime="2020-11">Nov 2020</time> (Part-Time) · Remote</p>
-          </div>
-          <ul>
-            <li>Implemented navigation and geolocation features to support on-demand veterinary services.</li>
-            <li>Improved the payment flow by integrating the Braintree SDK, enhancing the user experience and
-              reliability of transactions.</li>
+            <li><strong>iOS Developer, Treggo Argentina</strong> (Part-Time, <time datetime="2020-07">Jul 2020</time> –
+              <time datetime="2020-11">Nov 2020</time>): integrated MercadoPago and Google Maps SDKs in Swift and shipped
+              incremental app improvements.</li>
+            <li><strong>iOS Developer, KwikVet</strong> (Remote, <time datetime="2019-07">Jul 2019</time> –
+              <time datetime="2020-11">Nov 2020</time>, part-time after <time datetime="2020-03">Mar 2020</time>): built
+              navigation and geolocation for an on-demand veterinary app and integrated Braintree payments.</li>
           </ul>
         </article>
       </section>
@@ -319,6 +310,15 @@
   <script>
     // Uses the browser's native print-to-PDF so the exported file keeps a real,
     // selectable text layer that ATS and AI parsers can read (styles come from @media print).
+    // The phone number is kept out of the HTML so scrapers cannot harvest it from the public page;
+    // it is assembled only for the printed/PDF version.
+    const PHONE_PARTS = ['+54', '911', '3666', '7289'];
+    window.addEventListener('beforeprint', () => {
+      const phone = document.getElementById('contact-phone');
+      phone.href = 'tel:' + PHONE_PARTS.join('');
+      phone.textContent = PHONE_PARTS.join(' ');
+    });
+
     function downloadPDF() {
       const originalTitle = document.title;
       document.title = 'Jonatan_Gonzalez_CV';
