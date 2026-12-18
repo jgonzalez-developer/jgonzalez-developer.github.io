@@ -6,20 +6,65 @@
   <title>Jonatan Gonzalez – iOS & Flutter Developer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description"
+    content="Resume of Jonatan Gonzalez – iOS & Flutter Developer based in Buenos Aires, Argentina. 5+ years building mobile apps with Swift, SwiftUI, Objective-C, Dart and Flutter." />
+  <meta name="author" content="Jonatan Gonzalez" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jgonzalez-developer.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Jonatan Gonzalez – iOS & Flutter Developer" />
+  <meta property="og:description"
     content="Resume of Jonatan Gonzalez – iOS & Flutter Developer based in Buenos Aires, Argentina." />
+  <meta property="og:url" content="https://jgonzalez-developer.github.io/" />
   <link rel="stylesheet" href="styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://jgonzalez-developer.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Jonatan Gonzalez",
+      "jobTitle": "iOS Engineer",
+      "description": "iOS & Flutter Developer with 5+ years of experience building mobile apps with Swift, SwiftUI, Combine, Objective-C, Dart and Flutter.",
+      "email": "mailto:jonatan_gonzalez@me.com",
+      "telephone": "+54 911 3666 7289",
+      "url": "https://jgonzalez-developer.github.io/",
+      "sameAs": ["https://linkedin.com/in/joni-iosdev"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "worksFor": { "@type": "Organization", "name": "Viva Aerobus" },
+      "alumniOf": [
+        { "@type": "EducationalOrganization", "name": "CoderHouse" },
+        { "@type": "EducationalOrganization", "name": "Digital House" },
+        { "@type": "EducationalOrganization", "name": "EET Nº 5 – Lanús" }
+      ],
+      "knowsLanguage": [
+        { "@type": "Language", "name": "Spanish", "alternateName": "es" },
+        { "@type": "Language", "name": "English", "alternateName": "en" }
+      ],
+      "knowsAbout": [
+        "Swift", "SwiftUI", "Combine", "Objective-C", "Dart", "Flutter",
+        "MVC", "MVP", "MVVM", "VIP", "Clean Architecture", "SOLID", "Coordinator", "Server-Driven UI",
+        "Xcode", "Swift Package Manager", "CocoaPods", "REST APIs", "GraphQL", "Firebase", "CI/CD",
+        "Unit testing", "XCTest", "fastlane", "Refactoring", "Modularization", "Scrum"
+      ]
+    }
+  }
+  </script>
 </head>
 
 <body>
-  <button class="download-pdf-btn" onclick="downloadPDF()">Descargar PDF</button>
+  <button class="download-pdf-btn" type="button" onclick="downloadPDF()">Descargar PDF</button>
   <div class="page">
     <header>
       <h1>JONATAN GONZALEZ</h1>
-      <div class="subtitle">iOS & Flutter Developer</div>
-      <div class="contact">
+      <p class="subtitle">iOS &amp; Flutter Developer</p>
+      <address class="contact">
         <span>Buenos Aires, Argentina</span>•
-        <span>+54 911 3666 7289</span>•
+        <span><a href="tel:+5491136667289">+54 911 3666 7289</a></span>•
         <span><a href="mailto:jonatan_gonzalez@me.com">jonatan_gonzalez@me.com</a></span>
         <br />
         <span>
@@ -32,14 +77,13 @@
             jgonzalez-developer.github.io
           </a>
         </span>
-      </div>
+      </address>
     </header>
 
     <main>
-      <!-- SUMMARY -->
-      <section>
-        <h2>Summary</h2>
-        <div class="section-divider"></div>
+      <section id="summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Summary</h2>
+        <div class="section-divider" aria-hidden="true"></div>
         <p>
           Mobile developer with 5+ years of experience building intuitive, user-friendly mobile apps with best
           practices.
@@ -51,49 +95,45 @@
         </p>
       </section>
 
-      <!-- SKILLS -->
-      <section>
-        <h2>Skills</h2>
-        <div class="section-divider"></div>
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="section-divider" aria-hidden="true"></div>
 
-        <div class="skills-grid">
+        <dl class="skills-grid">
           <div class="skill-group">
-            <span class="skill-group-title">Languages &amp; Frameworks:</span>
-            <span class="skill-group-body">Swift, SwiftUI, Combine, Objective-C, Dart, Flutter</span>
+            <dt class="skill-group-title">Languages &amp; Frameworks:</dt>
+            <dd class="skill-group-body">Swift, SwiftUI, Combine, Objective-C, Dart, Flutter</dd>
           </div>
           <div class="skill-group">
-            <span class="skill-group-title">Architectures &amp; Patterns:</span>
-            <span class="skill-group-body">MVC, MVP, MVVM, VIP, Clean Architecture, SOLID, Coordinator, Patterns Design,
-              Server-Driven UI</span>
+            <dt class="skill-group-title">Architectures &amp; Patterns:</dt>
+            <dd class="skill-group-body">MVC, MVP, MVVM, VIP, Clean Architecture, SOLID, Coordinator, Design Patterns,
+              Server-Driven UI</dd>
           </div>
           <div class="skill-group">
-            <span class="skill-group-title">Tools &amp; Platforms:</span>
-            <span class="skill-group-body">Xcode, Android Studio, VS Code, Cursor AI, CocoaPods, Swift Package Manager,
-              REST
-              APIs,
-              GraphQL, Git (zsh), CI/CD, Firebase, Zoho CRM API, MercadoPago, crash &amp; product
-              analytics, Crashlytics, Sentry, XCode Cloud, Jira</span>
+            <dt class="skill-group-title">Tools &amp; Platforms:</dt>
+            <dd class="skill-group-body">Xcode, Android Studio, VS Code, Cursor AI, CocoaPods, Swift Package Manager,
+              REST APIs, GraphQL, Git (zsh), CI/CD, Firebase, Zoho CRM API, MercadoPago, crash &amp; product
+              analytics, Crashlytics, Sentry, Xcode Cloud, Jira</dd>
           </div>
           <div class="skill-group">
-            <span class="skill-group-title">Practices:</span>
-            <span class="skill-group-body">Code review, unit testing, refactoring, performance optimization,
-              modularization, Scrum / Agile</span>
+            <dt class="skill-group-title">Practices:</dt>
+            <dd class="skill-group-body">Code review, unit testing, refactoring, performance optimization,
+              modularization, Scrum / Agile</dd>
           </div>
-        </div>
+        </dl>
       </section>
 
-      <!-- EXPERIENCE -->
-      <section>
-        <h2>Experience</h2>
-        <div class="section-divider"></div>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <div class="section-divider" aria-hidden="true"></div>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Engineer</span>,
               <span class="job-company">Viva Aerobus</span>
-            </div>
-            <div class="job-meta">Dec 2025 – Present · Remote</div>
+            </h3>
+            <p class="job-meta"><time datetime="2025-12">Dec 2025</time> – Present · Remote</p>
           </div>
           <ul>
             <li>Develop and maintain Lucy, the airline's operations app for airport agents (iPhone and iPad), covering
@@ -108,15 +148,15 @@
               system components with adaptive iPhone/iPad layouts.</li>
             <li>Wrote unit tests with XCTest and shipped builds through fastlane and GitLab CI to TestFlight.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">Flutter Developer</span>,
               <span class="job-company">Catch Game App</span>
-            </div>
-            <div class="job-meta">Feb 2024 – Dec 2025 · Buenos Aires, Argentina</div>
+            </h3>
+            <p class="job-meta"><time datetime="2024-02">Feb 2024</time> – <time datetime="2025-12">Dec 2025</time> · Buenos Aires, Argentina</p>
           </div>
           <ul>
             <li>Developed a full-stack Flutter mobile application from scratch using Dart, implementing
@@ -132,15 +172,15 @@
             <li>Developed an iPad application for organizers and administrators in CatchGame, providing management tools
               and administrative features.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Engineer</span>,
               <span class="job-company">PhiBlock LLC</span>
-            </div>
-            <div class="job-meta">Sep 2023 – Feb 2025 · Remote</div>
+            </h3>
+            <p class="job-meta"><time datetime="2023-09">Sep 2023</time> – <time datetime="2025-02">Feb 2025</time> · Remote</p>
           </div>
           <ul>
             <li>Designed and implemented a Server-Driven UI (SDUI) framework capable of rendering dynamic screens at
@@ -152,15 +192,15 @@
             <li>Applied SOLID and clean code principles to improve readability, testability and performance of the
               framework.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Engineer</span>,
               <span class="job-company">Empowerment Labs</span>
-            </div>
-            <div class="job-meta">Nov 2022 – Sep 2023 · Remote</div>
+            </h3>
+            <p class="job-meta"><time datetime="2022-11">Nov 2022</time> – <time datetime="2023-09">Sep 2023</time> · Remote</p>
           </div>
           <ul>
             <li>Implemented new features and refactored existing flows using Swift under MVP and VIP (Clean
@@ -169,15 +209,15 @@
             <li>Developed a reusable SDUI module that enabled dynamic UI configuration across the app, reducing
               duplicated UI logic.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Engineer</span>,
               <span class="job-company">MercadoLibre Argentina (Checkout Team)</span>
-            </div>
-            <div class="job-meta">Mar 2021 – Nov 2022 · Buenos Aires, Argentina</div>
+            </h3>
+            <p class="job-meta"><time datetime="2021-03">Mar 2021</time> – <time datetime="2022-11">Nov 2022</time> · Buenos Aires, Argentina</p>
           </div>
           <ul>
             <li>Developed and maintained high-traffic checkout features in Swift, SwiftUI and Objective-C, using MVP and
@@ -187,15 +227,15 @@
             <li>Acted as weekly <strong>Bug Manager</strong>, triaging, prioritizing and following up on incidents
               across the platform.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Developer</span>,
               <span class="job-company">Flux IT / Galicia Bank</span>
-            </div>
-            <div class="job-meta">Apr 2020 – Feb 2021 · Buenos Aires, Argentina</div>
+            </h3>
+            <p class="job-meta"><time datetime="2020-04">Apr 2020</time> – <time datetime="2021-02">Feb 2021</time> · Buenos Aires, Argentina</p>
           </div>
           <ul>
             <li>Added new features in Swift for core banking modules, collaborating closely with other squads.</li>
@@ -204,581 +244,88 @@
             <li>Worked with QA to ensure smooth integration and deployment of new features for both retail and corporate
               users.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Developer</span>,
               <span class="job-company">Treggo Argentina (Part-Time)</span>
-            </div>
-            <div class="job-meta">Jul 2020 – Nov 2020 · Buenos Aires, Argentina</div>
+            </h3>
+            <p class="job-meta"><time datetime="2020-07">Jul 2020</time> – <time datetime="2020-11">Nov 2020</time> · Buenos Aires, Argentina</p>
           </div>
           <ul>
             <li>Integrated third-party SDKs (MercadoPago, Google Maps) using Swift.</li>
             <li>Fixed bugs and implemented incremental improvements to the mobile app experience.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="job">
+        <article class="job">
           <div class="job-header">
-            <div class="job-main">
+            <h3 class="job-main">
               <span class="job-title">iOS Developer</span>,
               <span class="job-company">KwikVet</span>
-            </div>
-            <div class="job-meta">Jul 2019 – Mar 2020 (Full-Time), then until Nov 2020 (Part-Time) · Remote</div>
+            </h3>
+            <p class="job-meta"><time datetime="2019-07">Jul 2019</time> – <time datetime="2020-03">Mar 2020</time> (Full-Time), then until <time datetime="2020-11">Nov 2020</time> (Part-Time) · Remote</p>
           </div>
           <ul>
             <li>Implemented navigation and geolocation features to support on-demand veterinary services.</li>
             <li>Improved the payment flow by integrating the Braintree SDK, enhancing the user experience and
               reliability of transactions.</li>
           </ul>
-        </div>
+        </article>
       </section>
 
-      <!-- EDUCATION -->
-      <section>
-        <h2>Education</h2>
-        <div class="section-divider"></div>
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="section-divider" aria-hidden="true"></div>
 
-        <div class="edu-item">
-          <div class="edu-title">CoderHouse – Product Management</div>
-          <div class="edu-meta">Dec 2023 – Feb 2024 · Buenos Aires, Argentina</div>
-        </div>
+        <article class="edu-item">
+          <h3 class="edu-title">CoderHouse – Product Management</h3>
+          <p class="edu-meta"><time datetime="2023-12">Dec 2023</time> – <time datetime="2024-02">Feb 2024</time> · Buenos Aires, Argentina</p>
+        </article>
 
-        <div class="edu-item">
-          <div class="edu-title">CoderHouse – Python Development</div>
-          <div class="edu-meta">Aug 2021 – Dec 2021 · Buenos Aires, Argentina</div>
-        </div>
+        <article class="edu-item">
+          <h3 class="edu-title">CoderHouse – Python Development</h3>
+          <p class="edu-meta"><time datetime="2021-08">Aug 2021</time> – <time datetime="2021-12">Dec 2021</time> · Buenos Aires, Argentina</p>
+        </article>
 
-        <div class="edu-item">
-          <div class="edu-title">Digital House – iOS Development</div>
-          <div class="edu-meta">Aug 2018 – Dec 2018 · Buenos Aires, Argentina</div>
-        </div>
+        <article class="edu-item">
+          <h3 class="edu-title">Digital House – iOS Development</h3>
+          <p class="edu-meta"><time datetime="2018-08">Aug 2018</time> – <time datetime="2018-12">Dec 2018</time> · Buenos Aires, Argentina</p>
+        </article>
 
-        <div class="edu-item">
-          <div class="edu-title">EET Nº 5 – Lanús, Buenos Aires</div>
-          <div class="edu-meta">Secondary School – Computer Technician · 2008</div>
-        </div>
+        <article class="edu-item">
+          <h3 class="edu-title">EET Nº 5 – Lanús, Buenos Aires</h3>
+          <p class="edu-meta">Secondary School – Computer Technician · <time datetime="2008">2008</time></p>
+        </article>
       </section>
 
-      <!-- LANGUAGES -->
-      <section>
-        <h2>Languages</h2>
-        <div class="section-divider"></div>
+      <section id="languages" aria-labelledby="languages-heading">
+        <h2 id="languages-heading">Languages</h2>
+        <div class="section-divider" aria-hidden="true"></div>
 
-        <div class="edu-item">
-          <div class="edu-title">Spanish</div>
-          <div class="edu-meta">Native</div>
-        </div>
-
-        <div class="edu-item">
-          <div class="edu-title">English</div>
-          <div class="edu-meta">B2 (Upper Intermediate)</div>
-        </div>
+        <dl>
+          <div class="edu-item">
+            <dt class="edu-title">Spanish</dt>
+            <dd class="edu-meta">Native</dd>
+          </div>
+          <div class="edu-item">
+            <dt class="edu-title">English</dt>
+            <dd class="edu-meta">B2 (Upper Intermediate)</dd>
+          </div>
+        </dl>
       </section>
     </main>
   </div>
   <script>
+    // Uses the browser's native print-to-PDF so the exported file keeps a real,
+    // selectable text layer that ATS and AI parsers can read (styles come from @media print).
     function downloadPDF() {
-      const element = document.querySelector('.page');
-      if (!element) {
-        console.error('Elemento .page no encontrado');
-        return;
-      }
-
-      // Ocultar el botón de descarga temporalmente
-      const downloadBtn = document.querySelector('.download-pdf-btn');
-      if (downloadBtn) {
-        downloadBtn.style.display = 'none';
-      }
-
-      // Asegurar que el elemento esté visible y tenga dimensiones
-      const originalDisplay = element.style.display;
-      const originalVisibility = element.style.visibility;
-      const originalPosition = element.style.position;
-      const originalLeft = element.style.left;
-
-      element.style.display = 'block';
-      element.style.visibility = 'visible';
-      element.style.position = 'static';
-      element.style.left = 'auto';
-
-      // Guardar y aplicar estilos optimizados para A4
-      const originalStyles = saveAndApplyStyles(element);
-
-      // Esperar un momento para que los estilos se apliquen
-      setTimeout(() => {
-        // Configuración optimizada para PDF A4
-        const opt = {
-          margin: [0, 0, 0, 0],
-          filename: 'Jonatan_Gonzalez_CV.pdf',
-          image: {
-            type: 'jpeg',
-            quality: 0.98
-          },
-          html2canvas: {
-            scale: 2,
-            useCORS: true,
-            letterRendering: true,
-            logging: false,
-            allowTaint: false,
-            backgroundColor: '#ffffff',
-            width: element.scrollWidth,
-            height: element.scrollHeight,
-            windowWidth: element.scrollWidth,
-            windowHeight: element.scrollHeight,
-            x: 0,
-            y: 0
-          },
-          jsPDF: {
-            unit: 'mm',
-            format: 'a4',
-            orientation: 'portrait',
-            compress: true
-          },
-          pagebreak: {
-            mode: ['avoid-all', 'css', 'legacy'],
-            avoid: ['h2', '.job', 'section']
-          }
-        };
-
-        html2pdf()
-          .set(opt)
-          .from(element)
-          .save()
-          .then(() => {
-            restoreStyles(element, originalStyles);
-
-            // Restaurar estilos del elemento
-            element.style.display = originalDisplay || '';
-            element.style.visibility = originalVisibility || '';
-            element.style.position = originalPosition || '';
-            element.style.left = originalLeft || '';
-
-            // Mostrar el botón de nuevo
-            if (downloadBtn) {
-              downloadBtn.style.display = '';
-            }
-          })
-          .catch((error) => {
-            console.error('Error al generar PDF:', error);
-            restoreStyles(element, originalStyles);
-
-            element.style.display = originalDisplay || '';
-            element.style.visibility = originalVisibility || '';
-            element.style.position = originalPosition || '';
-            element.style.left = originalLeft || '';
-
-            if (downloadBtn) {
-              downloadBtn.style.display = '';
-            }
-
-            alert('Error al generar el PDF. Por favor, intenta nuevamente.');
-          });
-      }, 100);
-    }
-
-    function saveAndApplyStyles(element) {
-      const originalStyles = {};
-
-      // Estilos del contenedor principal
-      const computedStyle = getComputedStyle(element);
-      originalStyles.page = {
-        padding: element.style.padding || computedStyle.padding || '',
-        fontSize: element.style.fontSize || computedStyle.fontSize || '',
-        lineHeight: element.style.lineHeight || computedStyle.lineHeight || '',
-        maxWidth: element.style.maxWidth || computedStyle.maxWidth || '',
-        width: element.style.width || computedStyle.width || '',
-        border: element.style.border || computedStyle.border || '',
-        margin: element.style.margin || computedStyle.margin || '',
-        boxShadow: element.style.boxShadow || computedStyle.boxShadow || ''
-      };
-
-      element.style.padding = '10mm 12mm';
-      element.style.fontSize = '9pt';
-      element.style.lineHeight = '1.25';
-      element.style.maxWidth = '100%';
-      element.style.width = '210mm';
-      element.style.border = 'none';
-      element.style.margin = '0';
-      element.style.boxShadow = 'none';
-
-      // Aplicar estilos a todos los elementos
-      applyStylesToElements(element, originalStyles);
-
-      return originalStyles;
-    }
-
-    function applyStylesToElements(element, originalStyles) {
-      // H1
-      const h1 = element.querySelector('h1');
-      if (h1) {
-        originalStyles.h1 = {
-          fontSize: h1.style.fontSize || '',
-          marginBottom: h1.style.marginBottom || '',
-          lineHeight: h1.style.lineHeight || ''
-        };
-        h1.style.fontSize = '14pt';
-        h1.style.marginBottom = '1px';
-        h1.style.lineHeight = '1.2';
-      }
-
-      // Subtitle
-      const subtitle = element.querySelector('.subtitle');
-      if (subtitle) {
-        originalStyles.subtitle = {
-          fontSize: subtitle.style.fontSize || '',
-          marginBottom: subtitle.style.marginBottom || ''
-        };
-        subtitle.style.fontSize = '9pt';
-        subtitle.style.marginBottom = '1px';
-      }
-
-      // Header
-      const header = element.querySelector('header');
-      if (header) {
-        originalStyles.header = {
-          marginBottom: header.style.marginBottom || '',
-          paddingBottom: header.style.paddingBottom || ''
-        };
-        header.style.marginBottom = '5px';
-        header.style.paddingBottom = '4px';
-      }
-
-      // Contact
-      const contact = element.querySelector('.contact');
-      if (contact) {
-        originalStyles.contact = {
-          fontSize: contact.style.fontSize || '',
-          marginTop: contact.style.marginTop || '',
-          lineHeight: contact.style.lineHeight || ''
-        };
-        contact.style.fontSize = '7.5pt';
-        contact.style.marginTop = '2px';
-        contact.style.lineHeight = '1.25';
-
-        contact.querySelectorAll('span').forEach(span => {
-          span.style.margin = '0 3px';
-        });
-      }
-
-      // Main
-      const main = element.querySelector('main');
-      if (main) {
-        originalStyles.main = {
-          marginTop: main.style.marginTop || '',
-          fontSize: main.style.fontSize || ''
-        };
-        main.style.marginTop = '4px';
-        main.style.fontSize = '8.5pt';
-      }
-
-      // Sections
-      element.querySelectorAll('section').forEach((section, index) => {
-        originalStyles[`section-${index}`] = {
-          marginBottom: section.style.marginBottom || ''
-        };
-        section.style.marginBottom = '6px';
-      });
-
-      // H2
-      element.querySelectorAll('h2').forEach((h2, index) => {
-        originalStyles[`h2-${index}`] = {
-          fontSize: h2.style.fontSize || '',
-          marginTop: h2.style.marginTop || '',
-          marginBottom: h2.style.marginBottom || '',
-          lineHeight: h2.style.lineHeight || ''
-        };
-        h2.style.fontSize = '9pt';
-        h2.style.marginTop = '3px';
-        h2.style.marginBottom = '1px';
-        h2.style.lineHeight = '1.2';
-      });
-
-      // Dividers
-      element.querySelectorAll('.section-divider').forEach((divider, index) => {
-        originalStyles[`divider-${index}`] = {
-          marginTop: divider.style.marginTop || '',
-          marginBottom: divider.style.marginBottom || '',
-          borderTopWidth: divider.style.borderTopWidth || ''
-        };
-        divider.style.marginTop = '1px';
-        divider.style.marginBottom = '3px';
-        divider.style.borderTopWidth = '0.5px';
-      });
-
-      // Paragraphs
-      element.querySelectorAll('p').forEach((p, index) => {
-        originalStyles[`p-${index}`] = {
-          fontSize: p.style.fontSize || '',
-          lineHeight: p.style.lineHeight || '',
-          marginBottom: p.style.marginBottom || '',
-          textIndent: p.style.textIndent || ''
-        };
-        p.style.fontSize = '8.5pt';
-        p.style.lineHeight = '1.3';
-        p.style.marginBottom = '2px';
-        p.style.textIndent = '1em';
-      });
-
-      // Jobs
-      element.querySelectorAll('.job').forEach((job, index) => {
-        originalStyles[`job-${index}`] = {
-          marginBottom: job.style.marginBottom || ''
-        };
-        job.style.marginBottom = '4px';
-      });
-
-      element.querySelectorAll('.job-header').forEach((header, index) => {
-        originalStyles[`jobHeader-${index}`] = {
-          marginBottom: header.style.marginBottom || ''
-        };
-        header.style.marginBottom = '1px';
-      });
-
-      element.querySelectorAll('.job-main').forEach((main, index) => {
-        originalStyles[`jobMain-${index}`] = {
-          fontSize: main.style.fontSize || ''
-        };
-        main.style.fontSize = '8.5pt';
-      });
-
-      element.querySelectorAll('.job-meta').forEach((meta, index) => {
-        originalStyles[`jobMeta-${index}`] = {
-          fontSize: meta.style.fontSize || '',
-          lineHeight: meta.style.lineHeight || ''
-        };
-        meta.style.fontSize = '7.5pt';
-        meta.style.lineHeight = '1.2';
-      });
-
-      // Lists
-      element.querySelectorAll('ul').forEach((ul, index) => {
-        originalStyles[`ul-${index}`] = {
-          marginTop: ul.style.marginTop || '',
-          marginLeft: ul.style.marginLeft || '',
-          marginBottom: ul.style.marginBottom || '',
-          paddingLeft: ul.style.paddingLeft || ''
-        };
-        ul.style.marginTop = '1px';
-        ul.style.marginLeft = '1.3em';
-        ul.style.marginBottom = '2px';
-        ul.style.paddingLeft = '0';
-      });
-
-      element.querySelectorAll('li').forEach((li, index) => {
-        originalStyles[`li-${index}`] = {
-          fontSize: li.style.fontSize || '',
-          lineHeight: li.style.lineHeight || '',
-          marginBottom: li.style.marginBottom || ''
-        };
-        li.style.fontSize = '8.5pt';
-        li.style.lineHeight = '1.3';
-        li.style.marginBottom = '0.5px';
-      });
-
-      // Skill groups
-      element.querySelectorAll('.skill-group').forEach((group, index) => {
-        originalStyles[`skillGroup-${index}`] = {
-          marginBottom: group.style.marginBottom || '',
-          fontSize: group.style.fontSize || '',
-          lineHeight: group.style.lineHeight || ''
-        };
-        group.style.marginBottom = '1.5px';
-        group.style.fontSize = '8.5pt';
-        group.style.lineHeight = '1.3';
-      });
-
-      // Education
-      element.querySelectorAll('.edu-item').forEach((item, index) => {
-        originalStyles[`eduItem-${index}`] = {
-          marginBottom: item.style.marginBottom || ''
-        };
-        item.style.marginBottom = '3px';
-      });
-
-      element.querySelectorAll('.edu-title').forEach((title, index) => {
-        originalStyles[`eduTitle-${index}`] = {
-          fontSize: title.style.fontSize || ''
-        };
-        title.style.fontSize = '8.5pt';
-      });
-
-      element.querySelectorAll('.edu-meta').forEach((meta, index) => {
-        originalStyles[`eduMeta-${index}`] = {
-          fontSize: meta.style.fontSize || '',
-          marginLeft: meta.style.marginLeft || '',
-          lineHeight: meta.style.lineHeight || ''
-        };
-        meta.style.fontSize = '7.5pt';
-        meta.style.marginLeft = '0.8em';
-        meta.style.lineHeight = '1.2';
-      });
-    }
-
-    function restoreStyles(element, originalStyles) {
-      // Restaurar estilos del contenedor
-      if (originalStyles.page) {
-        element.style.padding = originalStyles.page.padding || '';
-        element.style.fontSize = originalStyles.page.fontSize || '';
-        element.style.lineHeight = originalStyles.page.lineHeight || '';
-        element.style.maxWidth = originalStyles.page.maxWidth || '';
-        element.style.width = originalStyles.page.width || '';
-        element.style.border = originalStyles.page.border || '';
-        element.style.margin = originalStyles.page.margin || '';
-        element.style.boxShadow = originalStyles.page.boxShadow || '';
-      }
-
-      // Restaurar estilos de elementos
-      if (originalStyles.h1) {
-        const h1 = element.querySelector('h1');
-        if (h1) {
-          h1.style.fontSize = originalStyles.h1.fontSize || '';
-          h1.style.marginBottom = originalStyles.h1.marginBottom || '';
-          h1.style.lineHeight = originalStyles.h1.lineHeight || '';
-        }
-      }
-
-      if (originalStyles.subtitle) {
-        const subtitle = element.querySelector('.subtitle');
-        if (subtitle) {
-          subtitle.style.fontSize = originalStyles.subtitle.fontSize || '';
-          subtitle.style.marginBottom = originalStyles.subtitle.marginBottom || '';
-        }
-      }
-
-      if (originalStyles.header) {
-        const header = element.querySelector('header');
-        if (header) {
-          header.style.marginBottom = originalStyles.header.marginBottom || '';
-          header.style.paddingBottom = originalStyles.header.paddingBottom || '';
-        }
-      }
-
-      if (originalStyles.contact) {
-        const contact = element.querySelector('.contact');
-        if (contact) {
-          contact.style.fontSize = originalStyles.contact.fontSize || '';
-          contact.style.marginTop = originalStyles.contact.marginTop || '';
-          contact.style.lineHeight = originalStyles.contact.lineHeight || '';
-        }
-      }
-
-      if (originalStyles.main) {
-        const main = element.querySelector('main');
-        if (main) {
-          main.style.marginTop = originalStyles.main.marginTop || '';
-          main.style.fontSize = originalStyles.main.fontSize || '';
-        }
-      }
-
-      // Restaurar estilos de elementos múltiples
-      Object.keys(originalStyles).forEach(key => {
-        if (key.startsWith('section-')) {
-          const index = key.replace('section-', '');
-          const section = element.querySelectorAll('section')[index];
-          if (section && originalStyles[key]) {
-            section.style.marginBottom = originalStyles[key].marginBottom || '';
-          }
-        } else if (key.startsWith('h2-')) {
-          const index = key.replace('h2-', '');
-          const h2 = element.querySelectorAll('h2')[index];
-          if (h2 && originalStyles[key]) {
-            h2.style.fontSize = originalStyles[key].fontSize || '';
-            h2.style.marginTop = originalStyles[key].marginTop || '';
-            h2.style.marginBottom = originalStyles[key].marginBottom || '';
-            h2.style.lineHeight = originalStyles[key].lineHeight || '';
-          }
-        } else if (key.startsWith('divider-')) {
-          const index = key.replace('divider-', '');
-          const divider = element.querySelectorAll('.section-divider')[index];
-          if (divider && originalStyles[key]) {
-            divider.style.marginTop = originalStyles[key].marginTop || '';
-            divider.style.marginBottom = originalStyles[key].marginBottom || '';
-            divider.style.borderTopWidth = originalStyles[key].borderTopWidth || '';
-          }
-        } else if (key.startsWith('p-')) {
-          const index = key.replace('p-', '');
-          const p = element.querySelectorAll('p')[index];
-          if (p && originalStyles[key]) {
-            p.style.fontSize = originalStyles[key].fontSize || '';
-            p.style.lineHeight = originalStyles[key].lineHeight || '';
-            p.style.marginBottom = originalStyles[key].marginBottom || '';
-            p.style.textIndent = originalStyles[key].textIndent || '';
-          }
-        } else if (key.startsWith('job-')) {
-          const index = key.replace('job-', '');
-          const job = element.querySelectorAll('.job')[index];
-          if (job && originalStyles[key]) {
-            job.style.marginBottom = originalStyles[key].marginBottom || '';
-          }
-        } else if (key.startsWith('jobHeader-')) {
-          const index = key.replace('jobHeader-', '');
-          const header = element.querySelectorAll('.job-header')[index];
-          if (header && originalStyles[key]) {
-            header.style.marginBottom = originalStyles[key].marginBottom || '';
-          }
-        } else if (key.startsWith('jobMain-')) {
-          const index = key.replace('jobMain-', '');
-          const main = element.querySelectorAll('.job-main')[index];
-          if (main && originalStyles[key]) {
-            main.style.fontSize = originalStyles[key].fontSize || '';
-          }
-        } else if (key.startsWith('jobMeta-')) {
-          const index = key.replace('jobMeta-', '');
-          const meta = element.querySelectorAll('.job-meta')[index];
-          if (meta && originalStyles[key]) {
-            meta.style.fontSize = originalStyles[key].fontSize || '';
-            meta.style.lineHeight = originalStyles[key].lineHeight || '';
-          }
-        } else if (key.startsWith('ul-')) {
-          const index = key.replace('ul-', '');
-          const ul = element.querySelectorAll('ul')[index];
-          if (ul && originalStyles[key]) {
-            ul.style.marginTop = originalStyles[key].marginTop || '';
-            ul.style.marginLeft = originalStyles[key].marginLeft || '';
-            ul.style.marginBottom = originalStyles[key].marginBottom || '';
-            ul.style.paddingLeft = originalStyles[key].paddingLeft || '';
-          }
-        } else if (key.startsWith('li-')) {
-          const index = key.replace('li-', '');
-          const li = element.querySelectorAll('li')[index];
-          if (li && originalStyles[key]) {
-            li.style.fontSize = originalStyles[key].fontSize || '';
-            li.style.lineHeight = originalStyles[key].lineHeight || '';
-            li.style.marginBottom = originalStyles[key].marginBottom || '';
-          }
-        } else if (key.startsWith('skillGroup-')) {
-          const index = key.replace('skillGroup-', '');
-          const group = element.querySelectorAll('.skill-group')[index];
-          if (group && originalStyles[key]) {
-            group.style.marginBottom = originalStyles[key].marginBottom || '';
-            group.style.fontSize = originalStyles[key].fontSize || '';
-            group.style.lineHeight = originalStyles[key].lineHeight || '';
-          }
-        } else if (key.startsWith('eduItem-')) {
-          const index = key.replace('eduItem-', '');
-          const item = element.querySelectorAll('.edu-item')[index];
-          if (item && originalStyles[key]) {
-            item.style.marginBottom = originalStyles[key].marginBottom || '';
-          }
-        } else if (key.startsWith('eduTitle-')) {
-          const index = key.replace('eduTitle-', '');
-          const title = element.querySelectorAll('.edu-title')[index];
-          if (title && originalStyles[key]) {
-            title.style.fontSize = originalStyles[key].fontSize || '';
-          }
-        } else if (key.startsWith('eduMeta-')) {
-          const index = key.replace('eduMeta-', '');
-          const meta = element.querySelectorAll('.edu-meta')[index];
-          if (meta && originalStyles[key]) {
-            meta.style.fontSize = originalStyles[key].fontSize || '';
-            meta.style.marginLeft = originalStyles[key].marginLeft || '';
-            meta.style.lineHeight = originalStyles[key].lineHeight || '';
-          }
-        }
-      });
+      const originalTitle = document.title;
+      document.title = 'Jonatan_Gonzalez_CV';
+      window.addEventListener('afterprint', () => { document.title = originalTitle; }, { once: true });
+      window.print();
     }
   </script>
 </body>

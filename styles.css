@@ -233,6 +233,24 @@ li {
   margin-left: 1.5em;
 }
 
+/* Neutralize default styles of semantic tags (h3, address, p) so the layout matches the original */
+address {
+  font-style: normal;
+}
+
+.job-main,
+.edu-title {
+  font-size: inherit;
+}
+
+.subtitle,
+.job-meta,
+.edu-meta {
+  text-indent: 0;
+  text-align: inherit;
+  margin-bottom: 0;
+}
+
 @media (max-width: 768px) {
   body {
     flex-direction: column;
